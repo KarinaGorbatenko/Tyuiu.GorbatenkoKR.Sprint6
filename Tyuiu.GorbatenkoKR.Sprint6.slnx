@@ -20,8 +20,8 @@
     <Project Path="Tyuiu.GorbatenkoKR.Sprint6.Task3.V27/Tyuiu.GorbatenkoKR.Sprint6.Task3.V27.csproj" />
   </Folder>
   <Folder Name="/Task4/">
+    <Project Path="Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Lib/Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Lib.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Test/Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Test.csproj" />
     <Project Path="Tyuiu.GorbatenkoKR.Sprint6.Task4.V28/Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.csproj" />
   </Folder>
-  <Project Path="Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Lib/Tyuiu.GorbatenkoKR.Sprint6.Task4.V28.Lib.csproj" />
 </Solution>
