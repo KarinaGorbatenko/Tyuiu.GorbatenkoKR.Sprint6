@@ -18,9 +18,9 @@ namespace Tyuiu.GorbatenkoKR.Sprint6.Task5.V7.Test
 
                 double[] result = ds.LoadFromDataFile(path);
 
-                Assert.AreEqual(5, result.Length);
-                Assert.AreEqual(13, result[3]);
-                Assert.AreEqual(11.49, result[4]);
+                Assert.AreEqual(2, result.Length);
+                Assert.AreEqual(13, result[0]);
+                Assert.AreEqual(11.49, result[1]);
             }
             finally
             {
