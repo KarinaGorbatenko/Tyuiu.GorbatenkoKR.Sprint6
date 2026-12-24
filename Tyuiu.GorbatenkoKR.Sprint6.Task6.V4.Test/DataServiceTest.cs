@@ -33,11 +33,11 @@ namespace Tyuiu.GorbatenkoKR.Sprint6.Task6.V4.Test
 
             try
             {
-                File.WriteAllText(path, "MNRjtbh cuJ MGeh");
+                File.WriteAllText(path, "MNRjtbh UaZNpcgYjw");
 
                 string result = ds.CollectTextFromFile(path);
 
-                Assert.AreEqual("MNRjtbh", result);
+                Assert.AreEqual("", result);
             }
             finally
             {

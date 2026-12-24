@@ -16,7 +16,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint6.Task6.V4.Lib
 
             foreach (string word in words)
             {
-                if (word.Contains("n") || word.Contains("N"))
+                if (word.Contains("n"))
                 {
                     result += word + " ";
                 }
