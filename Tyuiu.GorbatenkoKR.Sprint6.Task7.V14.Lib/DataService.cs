@@ -15,10 +15,14 @@ namespace Tyuiu.GorbatenkoKR.Sprint6.Task7.V14.Lib
             for (int i = 0; i < rows; i++)
             {
                 string[] numbers = lines[i].Split(';');
-
                 for (int j = 0; j < cols; j++)
                 {
-                    matrix[i, j] = int.Parse(numbers[j]);
+                    int value = int.Parse(numbers[j].Trim());
+                    if (i == 1 && value % 2 == 0)
+                    {
+                        value = 44;
+                    }
+                    matrix[i, j] = value;
                 }
             }
 

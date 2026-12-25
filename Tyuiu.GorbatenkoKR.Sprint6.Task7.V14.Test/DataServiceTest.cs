@@ -16,11 +16,11 @@ namespace Tyuiu.GorbatenkoKR.Sprint6.Task7.V14.Test
                 "1;2;3\n4;5;6\n7;8;9");
 
             int[,] expected =
-            {
-            { 1, 2, 3 },
-            { 4, 5, 6 },
-            { 7, 8, 9 }
-        };
+{
+    { 1, 2, 3 },
+    { 44, 5, 44 },
+    { 7, 8, 9 }
+};
 
             int[,] actual = ds.GetMatrix(path);
 
